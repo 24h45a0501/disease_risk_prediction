@@ -11,6 +11,7 @@
   "dependencies": {
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
+    "@tailwindcss/postcss": "4.1.17",
     "@types/nodemailer": "^8.0.2",
     "@types/three": "^0.188.0",
     "dotenv": "17.3.1",
@@ -24,16 +25,17 @@
     "next": "16.4.6",
     "nodemailer": "^11.4.1",
     "pg": "8.20.0",
+    "postcss": "8.5.23",
     "react": "19.2.6",
     "react-dom": "19.2.6",
     "react-i18next": "^18.0.5",
     "recharts": "^3.11.3",
+    "tailwindcss": "4.1.17",
     "three": "^0.188.0",
     "tsx": "^4.23.16",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "4.1.17",
     "@types/node": "22.19.15",
     "@types/pg": "8.18.0",
     "@types/react": "19.2.14",
@@ -41,8 +43,6 @@
     "drizzle-kit": "0.31.10",
     "eslint": "9.39.4",
     "eslint-config-next": "16.4.6",
-    "postcss": "8.5.23",
-    "tailwindcss": "4.1.17",
     "typescript": "5.9.3"
   }
 }
